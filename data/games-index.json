@@ -1,0 +1,363 @@
+{
+ "games": [
+  {
+   "slug": "black-myth-wukong",
+   "game": "Black Myth: Wukong",
+   "aliases": [
+    "blackmythwukong"
+   ]
+  },
+  {
+   "slug": "sword-art-online-lost-song",
+   "game": "Sword Art Online: Lost Song",
+   "aliases": [
+    "saolostsong",
+    "swordartonlinelostsong"
+   ]
+  },
+  {
+   "slug": "ghost-of-tsushima",
+   "game": "Ghost of Tsushima",
+   "aliases": [
+    "ghostoftsushima",
+    "призракцусимы"
+   ]
+  },
+  {
+   "slug": "sword-art-online-fatal-bullet",
+   "game": "Sword Art Online: Fatal Bullet",
+   "aliases": [
+    "swordartonlinefatalbullet"
+   ]
+  },
+  {
+   "slug": "accel-world-vs-sword-art-online",
+   "game": "Accel World VS. Sword Art Online",
+   "aliases": [
+    "accelworldvssao",
+    "accelworldvssaodeluxe",
+    "accelworldvsswordartonline"
+   ]
+  },
+  {
+   "slug": "code-vein",
+   "game": "CODE VEIN",
+   "aliases": [
+    "codevein"
+   ]
+  },
+  {
+   "slug": "sword-art-online-re-hollow-fragment",
+   "game": "Sword Art Online: Re: Hollow Fragment",
+   "aliases": [
+    "swordartonlinerehollowfragment"
+   ]
+  },
+  {
+   "slug": "bloodborne",
+   "game": "Bloodborne",
+   "aliases": [
+    "bloodborne"
+   ]
+  },
+  {
+   "slug": "one-piece-pirate-warriors-2",
+   "game": "One Piece: Pirate Warriors 2",
+   "aliases": [
+    "onepiecepiratewarriors2"
+   ]
+  },
+  {
+   "slug": "one-piece-pirate-warriors-3",
+   "game": "One Piece: Pirate Warriors 3",
+   "aliases": [
+    "onepiecepiratewarriors3"
+   ]
+  },
+  {
+   "slug": "nte-neverness-to-everness",
+   "game": "NTE: Neverness to Everness",
+   "aliases": [
+    "ntenevernesstoeverness"
+   ]
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-2",
+   "game": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 2",
+   "aliases": [
+    "narutoshippudenultimateninjastorm2"
+   ]
+  },
+  {
+   "slug": "little-nightmares",
+   "game": "Little Nightmares",
+   "aliases": [
+    "littlenightmares"
+   ]
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-3-full-burst",
+   "game": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+   "aliases": [
+    "narutoshippudenultimateninjastorm3",
+    "narutoshippudenultimateninjastorm3fullburst"
+   ]
+  },
+  {
+   "slug": "one-piece-pirate-warriors",
+   "game": "One Piece: Pirate Warriors",
+   "aliases": [
+    "onepiecepiratewarriors"
+   ]
+  },
+  {
+   "slug": "metro-2033-redux",
+   "game": "Metro 2033 Redux",
+   "aliases": [
+    "metro2033redux"
+   ]
+  },
+  {
+   "slug": "naruto-shippuden-ultimate-ninja-storm-revolution",
+   "game": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Revolution",
+   "aliases": [
+    "narutoshippudenultimateninjastormrevolution"
+   ]
+  },
+  {
+   "slug": "undertale",
+   "game": "Undertale",
+   "aliases": [
+    "undertale"
+   ]
+  },
+  {
+   "slug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2",
+   "game": "Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles 2",
+   "aliases": [
+    "demonslayer2",
+    "demonslayerkimetsunoyaibathehinokamichronicles2"
+   ]
+  },
+  {
+   "slug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles",
+   "game": "Demon Slayer: Kimetsu no Yaiba - The Hinokami Chronicles",
+   "aliases": [
+    "demonslayer",
+    "demonslayerkimetsunoyaibathehinokamichronicles"
+   ]
+  },
+  {
+   "slug": "portal-2",
+   "game": "Portal 2",
+   "aliases": [
+    "portal2"
+   ]
+  },
+  {
+   "slug": "fairy-tail",
+   "game": "FAIRY TAIL",
+   "aliases": [
+    "fairytail"
+   ]
+  },
+  {
+   "slug": "naruto-ultimate-ninja-storm",
+   "game": "NARUTO: Ultimate Ninja STORM",
+   "aliases": [
+    "narutoultimateninjastorm"
+   ]
+  },
+  {
+   "slug": "metro-last-light-redux",
+   "game": "Metro: Last Light Redux",
+   "aliases": [
+    "metrolastlightredux"
+   ]
+  },
+  {
+   "slug": "street-racing-syndicate",
+   "game": "Street Racing Syndicate",
+   "aliases": [
+    "streetracingsyndicate"
+   ]
+  },
+  {
+   "slug": "little-nightmares-ii",
+   "game": "Little Nightmares II",
+   "aliases": [
+    "littlenightmaresii"
+   ]
+  },
+  {
+   "slug": "father-s-day",
+   "game": "Father's Day",
+   "aliases": [
+    "fathersday"
+   ]
+  },
+  {
+   "slug": "locked-up",
+   "game": "Locked Up",
+   "aliases": [
+    "lockedup"
+   ]
+  },
+  {
+   "slug": "little-witch-academia-chamber-of-time",
+   "game": "Little Witch Academia: Chamber of Time",
+   "aliases": [
+    "littlewitchacademiachamberoftime"
+   ]
+  },
+  {
+   "slug": "echoes-of-aincrad-demo",
+   "game": "Echoes of Aincrad (Demo)",
+   "aliases": [
+    "echoesofaincrad",
+    "echoesofaincraddemo"
+   ]
+  },
+  {
+   "slug": "limbo",
+   "game": "Limbo",
+   "aliases": [
+    "limbo"
+   ]
+  },
+  {
+   "slug": "stantsiya-saykhate",
+   "game": "Станция Сайхатэ",
+   "aliases": [
+    "станциясайхатэ"
+   ]
+  },
+  {
+   "slug": "scarlet-nexus",
+   "game": "SCARLET NEXUS",
+   "aliases": [
+    "scarletnexus"
+   ]
+  },
+  {
+   "slug": "portal",
+   "game": "Portal",
+   "aliases": [
+    "portal"
+   ]
+  },
+  {
+   "slug": "i-m-counting-to-6",
+   "game": "I'm Counting to 6...",
+   "aliases": [
+    "imcountingto6"
+   ]
+  },
+  {
+   "slug": "you-must",
+   "game": "You Must",
+   "aliases": [
+    "youmust"
+   ]
+  },
+  {
+   "slug": "find-yourself",
+   "game": "Find Yourself",
+   "aliases": [
+    "findyourself"
+   ]
+  },
+  {
+   "slug": "miside",
+   "game": "MiSide",
+   "aliases": [
+    "miside"
+   ]
+  },
+  {
+   "slug": "callus",
+   "game": "CALLUS",
+   "aliases": [
+    "callus"
+   ]
+  },
+  {
+   "slug": "april-24th",
+   "game": "April 24th",
+   "aliases": [
+    "april24th"
+   ]
+  },
+  {
+   "slug": "pieces-of-me",
+   "game": "Pieces of Me",
+   "aliases": [
+    "piecesofme"
+   ]
+  },
+  {
+   "slug": "september-7th",
+   "game": "September 7th",
+   "aliases": [
+    "september7th"
+   ]
+  },
+  {
+   "slug": "summer-of-58",
+   "game": "Summer of '58",
+   "aliases": [
+    "summerof58"
+   ]
+  },
+  {
+   "slug": "music-emika-games-album",
+   "game": "Music (EMIKA_GAMES album)",
+   "aliases": [
+    "musicemikagamesalbum"
+   ]
+  },
+  {
+   "slug": "music-song-tam-gde-poet-nebo",
+   "game": "Music (song: 空が歌う場所で / «Там, где поёт небо»)",
+   "aliases": [
+    "musicsongтамгдепоетнебо"
+   ]
+  },
+  {
+   "slug": "filmy-vituber-smotrit-filmy",
+   "game": "Фильмы (витубер смотрит фильмы)",
+   "aliases": [
+    "фильмывитуберсмотритфильмы"
+   ]
+  },
+  {
+   "slug": "death-note-istorii",
+   "game": "DEATH NOTE (истории)",
+   "aliases": [
+    "deathnoteистории",
+    "deathnoteисторий"
+   ]
+  },
+  {
+   "slug": "prochee-vlogi-intervyu",
+   "game": "Прочее (влоги / интервью)",
+   "aliases": [
+    "прочеевлогиинтервью"
+   ]
+  },
+  {
+   "slug": "music-single-vosstanie-kota",
+   "game": "Music (single: «Восстание кота» / 「ネコの反乱」)",
+   "aliases": [
+    "musicsingleвосстаниекота"
+   ]
+  },
+  {
+   "slug": "liya-arden-dvoynik-zapada-audiokniga",
+   "game": "Лия Арден — Двойник Запада (аудиокнига)",
+   "aliases": [
+    "лияардендвойникзападааудиокнига"
+   ]
+  }
+ ]
+}

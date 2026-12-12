@@ -1,4 +1,4 @@
-(function () {
+(window.siteNew || Promise.resolve()).then(function () {
   var box = document.getElementById('main-player');
   var eps = Array.prototype.slice.call(document.querySelectorAll('.ep'));
   if (!box || !eps.length) return;
@@ -35,4 +35,4 @@
   select(start, false);
   var on = eps[start];
   if (on && on.scrollIntoView && start > 0) on.parentNode.parentNode.parentNode.scrollTop = on.offsetTop - 60;
-})();
+});

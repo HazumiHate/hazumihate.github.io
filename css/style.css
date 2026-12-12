@@ -233,3 +233,4 @@ code{background:#fff;border:1px solid #bbb;padding:0 4px}
 .rusmeta{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:.88rem;margin-top:6px}
 .ruslinks{display:flex;flex-direction:column;gap:6px;align-items:flex-start;font-size:.88rem}
 @media (max-width:700px){.toc ol{columns:1}.tgpost{padding:14px}}
+.newb{font:700 .6rem "Unbounded";background:var(--red);color:#fff;padding:1px 5px;margin-left:4px;letter-spacing:.08em;text-transform:uppercase}
